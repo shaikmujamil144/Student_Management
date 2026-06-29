@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students | StudentFlow Enterprise</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body>
+<nav class="bg-indigo-600 text-white">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+        <a class="text-lg font-semibold" href="/">StudentFlow Enterprise</a>
+        <div class="flex gap-2">
+            <a class="px-3 py-1 rounded bg-indigo-100 text-indigo-700" href="/dashboard/admin">Dashboard</a>
+            <a class="px-3 py-1 rounded bg-indigo-100 text-indigo-700" href="/reports">Reports</a>
+        </div>
+    </div>
+</nav>
+
+<main class="max-w-7xl mx-auto px-4 py-8">
+    <div class="bg-white rounded-lg shadow p-6 mb-6">
+        <p class="text-sm text-indigo-600">Student Registry</p>
+        <h1 class="text-2xl font-semibold mt-1">Search, sort, and manage students</h1>
+        <p class="text-gray-600 mt-2">Use the search box, department filter, and export buttons to work through the student list.</p>
+    </div>
+
+    <div class="bg-white rounded-lg shadow p-6 mb-6">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4 items-end">
+            <div>
+                <label class="block text-sm text-gray-700">Search</label>
+                <input id="studentSearch" class="mt-1 block w-full rounded-md border-gray-300 px-3 py-2" placeholder="Roll number or student name">
+            </div>
+            <div>
+                <label class="block text-sm text-gray-700">Department</label>
+                <select class="mt-1 block w-full rounded-md border-gray-300 px-2 py-2">
+                    <option>All departments</option>
+                    <option>Computer Science</option>
+                    <option>Business</option>
+                    <option>Engineering</option>
+                </select>
+            </div>
+            <div>
+                <label class="block text-sm text-gray-700">Sort by</label>
+                <select class="mt-1 block w-full rounded-md border-gray-300 px-2 py-2">
+                    <option>Name</option>
+                    <option>CGPA</option>
+                    <option>Attendance</option>
+                    <option>Admission Date</option>
+                </select>
+            </div>
+            <div>
+                <button class="w-full py-2 rounded bg-indigo-600 text-white">Apply</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="bg-white rounded-lg shadow p-6">
+        <div class="overflow-x-auto">
+            <table class="min-w-full divide-y divide-gray-200">
+                <thead class="bg-gray-50">
+                <tr>
+                    <th class="px-4 py-2 text-left text-sm font-medium text-gray-700">Roll</th>
+                    <th class="px-4 py-2 text-left text-sm font-medium text-gray-700">Name</th>
+                    <th class="px-4 py-2 text-left text-sm font-medium text-gray-700">Email</th>
+                    <th class="px-4 py-2 text-left text-sm font-medium text-gray-700">Department</th>
+                    <th class="px-4 py-2 text-left text-sm font-medium text-gray-700">Semester</th>
+                    <th class="px-4 py-2 text-left text-sm font-medium text-gray-700">Attendance</th>
+                    <th class="px-4 py-2 text-left text-sm font-medium text-gray-700">CGPA</th>
+                    <th class="px-4 py-2 text-left text-sm font-medium text-gray-700">Fee Status</th>
+                </tr>
+                </thead>
+                <tbody class="bg-white divide-y divide-gray-200">
+                <tr>
+                    <td class="px-4 py-3">2026-CS-001</td>
+                    <td class="px-4 py-3">Aarav Kumar</td>
+                    <td class="px-4 py-3">aarav@example.com</td>
+                    <td class="px-4 py-3">Computer Science</td>
+                    <td class="px-4 py-3">6</td>
+                    <td class="px-4 py-3">91%</td>
+                    <td class="px-4 py-3">8.9</td>
+                    <td class="px-4 py-3"><span class="inline-block px-2 py-1 text-xs bg-green-100 text-green-800 rounded">PAID</span></td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-3">2026-IT-014</td>
+                    <td class="px-4 py-3">Meera Shah</td>
+                    <td class="px-4 py-3">meera@example.com</td>
+                    <td class="px-4 py-3">Information Technology</td>
+                    <td class="px-4 py-3">4</td>
+                    <td class="px-4 py-3">73%</td>
+                    <td class="px-4 py-3">8.1</td>
+                    <td class="px-4 py-3"><span class="inline-block px-2 py-1 text-xs bg-yellow-100 text-yellow-800 rounded">PARTIAL</span></td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</main>
+</body>
+</html>

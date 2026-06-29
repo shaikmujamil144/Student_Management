@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance | StudentFlow Enterprise</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body class="bg-gray-50">
+<nav class="bg-indigo-600 text-white">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+        <a class="text-lg font-semibold" href="/">StudentFlow Enterprise</a>
+        <div class="flex gap-2">
+            <a class="px-3 py-1 rounded bg-indigo-100 text-indigo-700" href="/dashboard/admin">Dashboard</a>
+            <a class="px-3 py-1 rounded bg-indigo-100 text-indigo-700" href="/reports">Reports</a>
+        </div>
+    </div>
+</nav>
+<main class="max-w-7xl mx-auto px-4 py-8">
+    <div class="bg-white rounded-lg shadow p-6 mb-6">
+        <p class="text-sm text-indigo-600">Attendance</p>
+        <h1 class="text-2xl font-semibold mt-1">Daily attendance overview</h1>
+        <p class="text-gray-600 mt-2">Mark, edit, and review student attendance records.</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+        <div class="bg-white rounded-lg shadow p-4"><div class="text-sm text-gray-500">Average Attendance</div><div class="text-2xl font-bold">87%</div></div>
+        <div class="bg-white rounded-lg shadow p-4"><div class="text-sm text-gray-500">Present Today</div><div class="text-2xl font-bold">312</div></div>
+        <div class="bg-white rounded-lg shadow p-4"><div class="text-sm text-gray-500">Low Attendance</div><div class="text-2xl font-bold">19</div></div>
+    </div>
+    <div class="bg-white rounded-lg shadow p-6">
+        <div class="overflow-x-auto">
+            <table class="min-w-full divide-y divide-gray-200">
+                <thead class="bg-gray-50">
+                <tr>
+                    <th class="px-4 py-2 text-left text-sm font-medium text-gray-700">Date</th>
+                    <th class="px-4 py-2 text-left text-sm font-medium text-gray-700">Student</th>
+                    <th class="px-4 py-2 text-left text-sm font-medium text-gray-700">Course</th>
+                    <th class="px-4 py-2 text-left text-sm font-medium text-gray-700">Status</th>
+                    <th class="px-4 py-2 text-left text-sm font-medium text-gray-700">Remarks</th>
+                </tr>
+                </thead>
+                <tbody class="bg-white divide-y divide-gray-200">
+                <tr>
+                    <td class="px-4 py-3">2026-06-29</td>
+                    <td class="px-4 py-3">Aarav Kumar</td>
+                    <td class="px-4 py-3">Database Systems</td>
+                    <td class="px-4 py-3"><span class="inline-block px-2 py-1 text-xs bg-green-100 text-green-800 rounded">PRESENT</span></td>
+                    <td class="px-4 py-3">-</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-3">2026-06-29</td>
+                    <td class="px-4 py-3">Meera Shah</td>
+                    <td class="px-4 py-3">Thermodynamics</td>
+                    <td class="px-4 py-3"><span class="inline-block px-2 py-1 text-xs bg-red-100 text-red-800 rounded">ABSENT</span></td>
+                    <td class="px-4 py-3">Medical leave</td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</main>
+</body>
+</html>

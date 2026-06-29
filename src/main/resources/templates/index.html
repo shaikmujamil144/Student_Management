@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise Student Management System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body>
+<nav class="bg-indigo-600 text-white">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+        <a class="text-xl font-semibold" href="/">StudentFlow Enterprise</a>
+        <div class="flex gap-2">
+            <a class="px-3 py-1 rounded bg-indigo-100 text-indigo-700" href="/login">Login</a>
+            <a class="px-3 py-1 rounded bg-indigo-100 text-indigo-700" href="/students">Students</a>
+            <a class="px-3 py-1 rounded bg-indigo-100 text-indigo-700" href="/departments">Departments</a>
+            <a class="px-3 py-1 rounded bg-indigo-100 text-indigo-700" href="/faculty">Faculty</a>
+            <a class="px-3 py-1 rounded bg-indigo-100 text-indigo-700" href="/courses">Courses</a>
+            <a class="px-3 py-1 rounded bg-indigo-100 text-indigo-700" href="/reports">Reports</a>
+            <a class="px-3 py-1 rounded bg-white text-indigo-700 font-medium" href="/dashboard/admin">Admin</a>
+        </div>
+    </div>
+</nav>
+
+<main class="max-w-7xl mx-auto px-4 py-10">
+    <section class="bg-white rounded-lg shadow p-8 mb-6">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-center">
+            <div>
+                <p class="text-sm text-indigo-600 font-medium">Enterprise student operations</p>
+                <h1 class="text-3xl font-extrabold mt-2">Secure academic administration for students, faculty, and leadership.</h1>
+                <p class="mt-4 text-gray-600">JWT-secured Spring Boot platform for attendance, marks, fees, reports, analytics, and role-based access.</p>
+                <div class="mt-6 flex flex-wrap gap-3">
+                    <a class="px-5 py-3 rounded bg-indigo-600 text-white" href="/login">Open Login</a>
+                    <a class="px-5 py-3 rounded border border-indigo-200 text-indigo-700" href="/dashboard/admin">View Dashboard</a>
+                </div>
+            </div>
+            <div>
+                <div class="bg-indigo-50 rounded-lg p-6 shadow">
+                    <h5 class="text-lg font-semibold">System Highlights</h5>
+                    <ul class="mt-3 text-gray-700 space-y-2">
+                        <li>JWT authentication and role-based authorization</li>
+                        <li>Student, faculty, course, fee, and attendance modules</li>
+                        <li>Swagger docs, soft delete, audit logs, and reporting</li>
+                        <li>Responsive Thymeleaf + Tailwind UI</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-4">
+        <div class="bg-white rounded-lg shadow p-4"><div class="text-sm text-gray-500">Students</div><div class="text-2xl font-bold">360+</div></div>
+        <div class="bg-white rounded-lg shadow p-4"><div class="text-sm text-gray-500">Faculty</div><div class="text-2xl font-bold">42</div></div>
+        <div class="bg-white rounded-lg shadow p-4"><div class="text-sm text-gray-500">Courses</div><div class="text-2xl font-bold">128</div></div>
+        <div class="bg-white rounded-lg shadow p-4"><div class="text-sm text-gray-500">Departments</div><div class="text-2xl font-bold">8</div></div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <a class="block bg-white rounded-lg shadow p-6" href="/attendance">
+            <div class="text-sm text-indigo-600">Operations</div>
+            <h5 class="mt-2 text-lg font-semibold">Attendance tracking</h5>
+            <p class="mt-1 text-gray-600">Review class attendance and low-attendance signals.</p>
+        </a>
+        <a class="block bg-white rounded-lg shadow p-6" href="/marks">
+            <div class="text-sm text-indigo-600">Academics</div>
+            <h5 class="mt-2 text-lg font-semibold">Marks management</h5>
+            <p class="mt-1 text-gray-600">Follow assessments, grades, and pass/fail progress.</p>
+        </a>
+        <a class="block bg-white rounded-lg shadow p-6" href="/fees">
+            <div class="text-sm text-indigo-600">Finance</div>
+            <h5 class="mt-2 text-lg font-semibold">Fee status</h5>
+            <p class="mt-1 text-gray-600">See collections, dues, and payment history.</p>
+        </a>
+    </div>
+</main>
+</body>
+</html>

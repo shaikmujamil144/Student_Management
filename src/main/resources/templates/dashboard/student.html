@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body class="bg-gray-50">
+<nav class="bg-indigo-600 text-white">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+        <a class="text-lg font-semibold" href="/">StudentFlow Enterprise</a>
+        <div class="flex gap-2">
+            <a class="px-3 py-1 rounded bg-indigo-100 text-indigo-700" href="/dashboard/student">Student</a>
+            <a class="px-3 py-1 rounded bg-indigo-100 text-indigo-700" href="/dashboard/admin">Admin</a>
+        </div>
+    </div>
+</nav>
+<main class="max-w-7xl mx-auto px-4 py-8">
+    <div class="bg-white rounded-lg shadow p-6">
+        <p class="text-sm text-indigo-600">Student Portal</p>
+        <h1 class="text-2xl font-semibold mt-1">Attendance, marks, fee status, and notifications</h1>
+        <p class="text-gray-600 mt-2">A compact view for profile progress and academic details.</p>
+        <div class="mt-4 grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="bg-white rounded-lg shadow p-4"><div class="text-sm text-gray-500">Attendance</div><div class="text-2xl font-bold">88%</div></div>
+            <div class="bg-white rounded-lg shadow p-4"><div class="text-sm text-gray-500">Marks</div><div class="text-2xl font-bold">A</div></div>
+            <div class="bg-white rounded-lg shadow p-4"><div class="text-sm text-gray-500">Fee Status</div><div class="text-2xl font-bold">Partial</div></div>
+            <div class="bg-white rounded-lg shadow p-4"><div class="text-sm text-gray-500">Notifications</div><div class="text-2xl font-bold">3</div></div>
+        </div>
+    </div>
+</main>
+</body>
+</html>

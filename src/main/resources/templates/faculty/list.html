@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty | StudentFlow Enterprise</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body class="bg-gray-50">
+<nav class="bg-indigo-600 text-white">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+        <a class="text-lg font-semibold" href="/">StudentFlow Enterprise</a>
+        <div class="flex gap-2">
+            <a class="px-3 py-1 rounded bg-indigo-100 text-indigo-700" href="/dashboard/admin">Dashboard</a>
+            <a class="px-3 py-1 rounded bg-indigo-100 text-indigo-700" href="/reports">Reports</a>
+        </div>
+    </div>
+</nav>
+<main class="max-w-7xl mx-auto px-4 py-8">
+    <div class="bg-white rounded-lg shadow p-6 mb-6">
+        <p class="text-sm text-indigo-600">Faculty</p>
+        <h1 class="text-2xl font-semibold mt-1">Teaching staff directory</h1>
+        <p class="text-gray-600 mt-2">Track staff identity, designation, and department assignment.</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+        <div class="bg-white rounded-lg shadow p-4"><div class="text-sm text-gray-500">Faculty Members</div><div class="text-2xl font-bold">42</div></div>
+        <div class="bg-white rounded-lg shadow p-4"><div class="text-sm text-gray-500">Courses Assigned</div><div class="text-2xl font-bold">128</div></div>
+        <div class="bg-white rounded-lg shadow p-4"><div class="text-sm text-gray-500">Departments Covered</div><div class="text-2xl font-bold">8</div></div>
+    </div>
+    <div class="bg-white rounded-lg shadow p-6">
+        <div class="overflow-x-auto">
+            <table class="min-w-full divide-y divide-gray-200">
+                <thead class="bg-gray-50">
+                <tr>
+                    <th class="px-4 py-2 text-left text-sm font-medium text-gray-700">ID</th>
+                    <th class="px-4 py-2 text-left text-sm font-medium text-gray-700">Name</th>
+                    <th class="px-4 py-2 text-left text-sm font-medium text-gray-700">Email</th>
+                    <th class="px-4 py-2 text-left text-sm font-medium text-gray-700">Designation</th>
+                    <th class="px-4 py-2 text-left text-sm font-medium text-gray-700">Department</th>
+                </tr>
+                </thead>
+                <tbody class="bg-white divide-y divide-gray-200">
+                <tr>
+                    <td class="px-4 py-3">F-1001</td>
+                    <td class="px-4 py-3">Dr. Anita Sharma</td>
+                    <td class="px-4 py-3">anita@example.com</td>
+                    <td class="px-4 py-3">Professor</td>
+                    <td class="px-4 py-3">Computer Science</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-3">F-1007</td>
+                    <td class="px-4 py-3">Mr. Rahul Mehta</td>
+                    <td class="px-4 py-3">rahul@example.com</td>
+                    <td class="px-4 py-3">Assistant Professor</td>
+                    <td class="px-4 py-3">Engineering</td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</main>
+</body>
+</html>

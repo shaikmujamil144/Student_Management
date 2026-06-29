@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports | StudentFlow Enterprise</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body class="bg-gray-50">
+<nav class="bg-indigo-600 text-white">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+        <a class="text-lg font-semibold" href="/">StudentFlow Enterprise</a>
+        <div class="flex gap-2">
+            <a class="px-3 py-1 rounded bg-indigo-100 text-indigo-700" href="/dashboard/admin">Dashboard</a>
+            <a class="px-3 py-1 rounded bg-indigo-100 text-indigo-700" href="/reports">Reports</a>
+        </div>
+    </div>
+</nav>
+<main class="max-w-7xl mx-auto px-4 py-8">
+    <div class="bg-white rounded-lg shadow p-6 mb-6">
+        <p class="text-sm text-indigo-600">Exports</p>
+        <h1 class="text-2xl font-semibold mt-1">Download operational reports</h1>
+        <p class="text-gray-600 mt-2">CSV export is active now and the layout is ready for PDF and Excel integration.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="bg-white rounded-lg shadow p-6">
+            <h5 class="font-semibold">Student reports</h5>
+            <p class="text-gray-600">Export student profile, attendance, and fee tracking data.</p>
+            <div class="mt-4 flex gap-2">
+                <a class="px-3 py-2 rounded bg-indigo-600 text-white" href="/api/reports/students.csv">Students CSV</a>
+                <a class="px-3 py-2 rounded border" href="/api/reports/attendance.csv">Attendance CSV</a>
+            </div>
+        </div>
+        <div class="bg-white rounded-lg shadow p-6">
+            <h5 class="font-semibold">Academic reports</h5>
+            <p class="text-gray-600">Export marks, fee, and department summaries for management review.</p>
+            <div class="mt-4 flex gap-2">
+                <a class="px-3 py-2 rounded bg-indigo-600 text-white" href="/api/reports/marks.csv">Marks CSV</a>
+                <a class="px-3 py-2 rounded border" href="/api/reports/fees.csv">Fees CSV</a>
+                <a class="px-3 py-2 rounded border" href="/api/reports/departments.csv">Departments CSV</a>
+            </div>
+        </div>
+    </div>
+</main>
+</body>
+</html>
